@@ -1,0 +1,20 @@
+@TodoWebApi_HostAddress = https://localhost:7125
+
+POST {{TodoWebApi_HostAddress}}/api/todoitems
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "feed fish",
+  "isComplete": false
+}
+###
+
+GET {{TodoWebApi_HostAddress}}/api/todoitems
+
+###
+
+
+DELETE {{TodoWebApi_HostAddress}}/api/todoitems/1
+
+###
