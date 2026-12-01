@@ -6,7 +6,8 @@ Content-Type: application/json
 {
   "id": 1,
   "name": "feed fish",
-  "isComplete": false
+  "isComplete": false,
+  "secret" : "igen"
 }
 ###
 
@@ -15,6 +16,11 @@ GET {{TodoWebApi_HostAddress}}/api/todoitems
 ###
 
 
-DELETE {{TodoWebApi_HostAddress}}/api/todoitems/1
+DELETE {{TodoWebApi_HostAddress}}/api/todoitems/
+
+###
+
+@id=3
+GET {{TodoWebApi_HostAddress}}/api/todoitems/{{id}}
 
 ###

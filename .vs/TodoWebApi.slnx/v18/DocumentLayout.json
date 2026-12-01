@@ -3,24 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\KERY\\source\\repos\\TodoWebApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E4188E1A-C729-40E1-8EC0-C763DF0D5E85}|TodoWebApi\\TodoWebApi.csproj|c:\\users\\kery\\source\\repos\\todowebapi\\todowebapi\\todowebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
-      "RelativeMoniker": "D:0:0:{E4188E1A-C729-40E1-8EC0-C763DF0D5E85}|TodoWebApi\\TodoWebApi.csproj|solutionrelative:todowebapi\\todowebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+      "AbsoluteMoniker": "D:0:0:{53382637-05AD-F173-F5E5-14E7B22A4FC1}|TodoWebApi\\TodoWebApi.csproj|c:\\users\\kery\\source\\repos\\todowebapi\\todowebapi\\todowebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{53382637-05AD-F173-F5E5-14E7B22A4FC1}|TodoWebApi\\TodoWebApi.csproj|solutionrelative:todowebapi\\todowebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4188E1A-C729-40E1-8EC0-C763DF0D5E85}|TodoWebApi\\TodoWebApi.csproj|c:\\users\\kery\\source\\repos\\todowebapi\\todowebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4188E1A-C729-40E1-8EC0-C763DF0D5E85}|TodoWebApi\\TodoWebApi.csproj|solutionrelative:todowebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{53382637-05AD-F173-F5E5-14E7B22A4FC1}|TodoWebApi\\TodoWebApi.csproj|c:\\users\\kery\\source\\repos\\todowebapi\\todowebapi\\controllers\\todoitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53382637-05AD-F173-F5E5-14E7B22A4FC1}|TodoWebApi\\TodoWebApi.csproj|solutionrelative:todowebapi\\controllers\\todoitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4188E1A-C729-40E1-8EC0-C763DF0D5E85}|TodoWebApi\\TodoWebApi.csproj|c:\\users\\kery\\source\\repos\\todowebapi\\todowebapi\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4188E1A-C729-40E1-8EC0-C763DF0D5E85}|TodoWebApi\\TodoWebApi.csproj|solutionrelative:todowebapi\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{53382637-05AD-F173-F5E5-14E7B22A4FC1}|TodoWebApi\\TodoWebApi.csproj|c:\\users\\kery\\source\\repos\\todowebapi\\todowebapi\\models\\todoitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53382637-05AD-F173-F5E5-14E7B22A4FC1}|TodoWebApi\\TodoWebApi.csproj|solutionrelative:todowebapi\\models\\todoitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4188E1A-C729-40E1-8EC0-C763DF0D5E85}|TodoWebApi\\TodoWebApi.csproj|c:\\users\\kery\\source\\repos\\todowebapi\\todowebapi\\models\\todocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4188E1A-C729-40E1-8EC0-C763DF0D5E85}|TodoWebApi\\TodoWebApi.csproj|solutionrelative:todowebapi\\models\\todocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{53382637-05AD-F173-F5E5-14E7B22A4FC1}|TodoWebApi\\TodoWebApi.csproj|c:\\users\\kery\\source\\repos\\todowebapi\\todowebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53382637-05AD-F173-F5E5-14E7B22A4FC1}|TodoWebApi\\TodoWebApi.csproj|solutionrelative:todowebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KERY\\source\\repos\\TodoWebApi\\TodoWebApi\\Controllers\\TodoItemsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TodoWebApi\\Controllers\\TodoItemsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{53382637-05AD-F173-F5E5-14E7B22A4FC1}|TodoWebApi\\TodoWebApi.csproj|c:\\users\\kery\\source\\repos\\todowebapi\\todowebapi\\models\\todocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53382637-05AD-F173-F5E5-14E7B22A4FC1}|TodoWebApi\\TodoWebApi.csproj|solutionrelative:todowebapi\\models\\todocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53382637-05AD-F173-F5E5-14E7B22A4FC1}|TodoWebApi\\TodoWebApi.csproj|c:\\users\\kery\\source\\repos\\todowebapi\\todowebapi\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53382637-05AD-F173-F5E5-14E7B22A4FC1}|TodoWebApi\\TodoWebApi.csproj|solutionrelative:todowebapi\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,11 +34,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\KERY\\source\\repos\\TodoWebApi\\TodoWebApi\\Program.cs",
               "RelativeDocumentMoniker": "TodoWebApi\\Program.cs",
@@ -44,6 +48,19 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T21:43:44.522Z",
               "IsPinned": true,
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TodoItemDTO.cs",
+              "DocumentMoniker": "C:\\Users\\KERY\\source\\repos\\TodoWebApi\\TodoWebApi\\Models\\TodoItemDTO.cs",
+              "RelativeDocumentMoniker": "TodoWebApi\\Models\\TodoItemDTO.cs",
+              "ToolTip": "C:\\Users\\KERY\\source\\repos\\TodoWebApi\\TodoWebApi\\Models\\TodoItemDTO.cs",
+              "RelativeToolTip": "TodoWebApi\\Models\\TodoItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T22:08:46.996Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
@@ -55,7 +72,7 @@
               "RelativeDocumentMoniker": "TodoWebApi\\TodoWebApi.http",
               "ToolTip": "C:\\Users\\KERY\\source\\repos\\TodoWebApi\\TodoWebApi\\TodoWebApi.http",
               "RelativeToolTip": "TodoWebApi\\TodoWebApi.http",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
               "WhenOpened": "2026-12-01T21:56:41.922Z",
               "EditorCaption": "",
@@ -63,13 +80,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "TodoItemsController.cs",
               "DocumentMoniker": "C:\\Users\\KERY\\source\\repos\\TodoWebApi\\TodoWebApi\\Controllers\\TodoItemsController.cs",
               "RelativeDocumentMoniker": "TodoWebApi\\Controllers\\TodoItemsController.cs",
               "ToolTip": "C:\\Users\\KERY\\source\\repos\\TodoWebApi\\TodoWebApi\\Controllers\\TodoItemsController.cs",
               "RelativeToolTip": "TodoWebApi\\Controllers\\TodoItemsController.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAwwCYAAAAnAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T21:54:45.272Z",
               "EditorCaption": "",
@@ -77,7 +94,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "TodoContext.cs",
               "DocumentMoniker": "C:\\Users\\KERY\\source\\repos\\TodoWebApi\\TodoWebApi\\Models\\TodoContext.cs",
               "RelativeDocumentMoniker": "TodoWebApi\\Models\\TodoContext.cs",
@@ -86,12 +103,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T21:45:46.442Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "TodoItem.cs",
               "DocumentMoniker": "C:\\Users\\KERY\\source\\repos\\TodoWebApi\\TodoWebApi\\Models\\TodoItem.cs",
               "RelativeDocumentMoniker": "TodoWebApi\\Models\\TodoItem.cs",
@@ -100,7 +116,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T21:45:10.697Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]

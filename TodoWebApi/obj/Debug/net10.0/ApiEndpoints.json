@@ -1,7 +1,7 @@
 [
   {
     "ContainingType": "TodoItemsController",
-    "Method": "GetTodoItem",
+    "Method": "GetTodoItems",
     "RelativePath": "api/TodoItems",
     "HttpMethod": "GET",
     "IsController": true,
@@ -9,7 +9,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[TodoWebApi.Models.TodoItem, TodoWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[TodoWebApi.Models.TodoItemDTO, TodoWebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -28,14 +28,14 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "todoitem",
-        "Type": "TodoWebApi.Models.TodoItem",
+        "Name": "todoDTO",
+        "Type": "TodoWebApi.Models.TodoItemDTO",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "TodoWebApi.Models.TodoItem",
+        "Type": "TodoWebApi.Models.TodoItemDTO",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -61,7 +61,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "TodoWebApi.Models.TodoItem",
+        "Type": "TodoWebApi.Models.TodoItemDTO",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -81,12 +81,12 @@
     "Parameters": [
       {
         "Name": "id",
-        "Type": "System.Nullable\u00601[[System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "System.Int64",
         "IsRequired": true
       },
       {
-        "Name": "todoitem",
-        "Type": "TodoWebApi.Models.TodoItem",
+        "Name": "todoDTO",
+        "Type": "TodoWebApi.Models.TodoItemDTO",
         "IsRequired": true
       }
     ],
@@ -102,7 +102,7 @@
     "Parameters": [
       {
         "Name": "id",
-        "Type": "System.Nullable\u00601[[System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "System.Int64",
         "IsRequired": true
       }
     ],
